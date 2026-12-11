@@ -1,0 +1,7 @@
+Validation performed:
+- PHP syntax checks passed for index.php, flag.php, and src/Gadgets.php.
+- PHP CLI gadget-chain test passed: ArtifactEnvelope destructor triggered MetadataToken string conversion, PreviewRenderer include, and emitted the included output.
+- The reference solver's PHP serialized object graph uses the correct class/property structure and the 33-byte absolute upload path.
+- Player archive contains only CHALLENGE.md and a checksum manifest (story, objective, rules, URL placeholder).
+- Organizer archive contains application source, assets, Docker/Compose and Render deployment files, walkthrough, solver, and configuration.
+- Full multipart HTTP test against the Docker image was not run here because Docker is unavailable in this environment. Build and run solve.py against the deployed service before event release.

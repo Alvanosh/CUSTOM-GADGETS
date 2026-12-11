@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: custom-gadgets-ctf
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /?action=status
+    envVars:
+      - key: CTF_FLAG
+        sync: false

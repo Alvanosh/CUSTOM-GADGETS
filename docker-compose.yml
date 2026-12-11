@@ -1,0 +1,15 @@
+services:
+  custom-gadgets:
+    build:
+      context: .
+      args:
+        CTF_FLAG: ${CTF_FLAG:-OXCODE{CUSTOM_GADGET_CHAIN_ARCHIVE_RENDERER}}
+    ports:
+      - "8088:80"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/www/html/uploads:uid=33,gid=33,mode=0750
+    mem_limit: 384m
+    cpus: 0.75
+    restart: unless-stopped
